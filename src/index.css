@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 210 100% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 100% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 100% 12%;
+
+    --primary: 210 100% 12%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 195 100% 35%;
+    --secondary-foreground: 0 0% 100%;
+
+    --neon: 75 100% 52%;
+    --neon-foreground: 210 100% 12%;
+
+    --muted: 210 30% 92%;
+    --muted-foreground: 210 20% 45%;
+
+    --accent: 75 100% 52%;
+    --accent-foreground: 210 100% 12%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 30% 85%;
+    --input: 210 30% 85%;
+    --ring: 75 100% 52%;
+
+    --radius: 0.75rem;
+
+    --gradient-neon: linear-gradient(135deg, hsl(75 100% 52%), hsl(85 100% 45%));
+    --gradient-metallic: linear-gradient(135deg, hsl(195 100% 35%), hsl(210 100% 25%));
+    --gradient-dark: linear-gradient(180deg, hsl(210 100% 8%), hsl(210 100% 12%));
+    
+    --shadow-neon: 0 0 20px hsl(75 100% 52% / 0.4);
+    --shadow-strong: 0 10px 40px -10px hsl(210 100% 12% / 0.5);
+
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 210 100% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 210 100% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 210 100% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 75 100% 52%;
+    --primary-foreground: 210 100% 12%;
+
+    --secondary: 195 100% 35%;
+    --secondary-foreground: 0 0% 100%;
+
+    --neon: 75 100% 52%;
+    --neon-foreground: 210 100% 12%;
+
+    --muted: 210 50% 20%;
+    --muted-foreground: 210 20% 70%;
+
+    --accent: 75 100% 52%;
+    --accent-foreground: 210 100% 12%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 50% 20%;
+    --input: 210 50% 20%;
+    --ring: 75 100% 52%;
+
+    --gradient-neon: linear-gradient(135deg, hsl(75 100% 52%), hsl(85 100% 45%));
+    --gradient-metallic: linear-gradient(135deg, hsl(195 100% 35%), hsl(210 100% 25%));
+    --gradient-dark: linear-gradient(180deg, hsl(210 100% 5%), hsl(210 100% 12%));
+    
+    --shadow-neon: 0 0 30px hsl(75 100% 52% / 0.5);
+    --shadow-strong: 0 10px 50px -10px hsl(0 0% 0% / 0.8);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
